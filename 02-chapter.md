@@ -156,6 +156,10 @@ Ustanovenie je odkazovacou normou, ktorá nezakladá samostatný obsah imunity, 
 
 ZÁKLADNÉ POVINNOSTI SUDCU A ZÁKLADNÉ PRÁVA SUDCU
 
+**Historické znenie k 23. októbru 2013.** Pri posudzovaní návrhu na odňatie veci najvyšší súd vychádzal z vtedajšieho odseku 1, ktorý zakazoval stíhať sudcu za rozhodovanie. Odsúdený odvodzoval dôvod na odňatie veci od trestného oznámenia podaného pre rozhodnutie senátu o obnove. Súd dôvod na delegáciu nezistil. O trestnej zodpovednosti členov senátu v tomto konaní nerozhodoval.
+
+*NS SR, uznesenie zo dňa 23. 10. 2013, [3 Tost 24/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=31274).*
+
 ### § 30
 
 > Základné povinnosti sudcu
@@ -197,6 +201,10 @@ ZÁKLADNÉ POVINNOSTI SUDCU A ZÁKLADNÉ PRÁVA SUDCU
 > (11) Sudca je povinný dodržiavať pravidlá bezpečnosti a ochrany zdravia pri práci podľa osobitného zákona;11aa) na účely bezpečnosti a ochrany zdravia pri práci sa sudca posudzuje ako zamestnanec.
 
 Toto rozsiahle ustanovenie je normatívnym jadrom sudcovskej etiky a integrity zakotveným priamo v zákone (nie iba v internom etickom kódexe). Odsek 1 formuluje generálnu klauzulu — zákaz akéhokoľvek konania, ktoré by mohlo narušiť vážnosť funkcie alebo ohroziť dôveru v nezávislé, nestranné a spravodlivé rozhodovanie, a to nielen pri výkone funkcie, ale aj v občianskom živote a dokonca aj po skončení funkcie — táto časová a vecná šírka odráža osobitnú spoločenskú exponovanosť sudcovskej funkcie, ktorej dôveryhodnosť závisí od celkového správania nositeľa, nielen od kvality jeho rozhodovania. Odsek 2 konkretizuje generálnu klauzulu do katalógu povinností slúžiacich priamo záruke nezávislosti a nestrannosti — najvýznamnejšie je písmeno b), ktoré ukladá sudcovi aktívnu povinnosť odmietnuť akýkoľvek zásah alebo nátlak (nielen sa mu nepoddať, ale ho odmietnuť, čo v praxi zahŕňa aj povinnosť taký zásah oznámiť), a písmeno c), ktoré chráni sudcu pred vplyvom verejnej mienky a médií — kľúčová záruka najmä v citlivých, mediálne sledovaných kauzách. Odsek 3 zakotvuje zákaz jednostranných (ex parte) kontaktov s účastníkmi konania mimo procesného rámca, čo je základný predpoklad rovnosti zbraní a dôvery v nestrannosť. Odsek 4 formuluje povinnosť plynulosti konania a súčasne dáva sudcovi nástroj — upozorniť predsedu súdu na neúmerné zaťaženie, čím sa zodpovednosť za prieťahy čiastočne presúva aj na organizačnú zložku súdu, ak na upozornenie nereaguje. Odsek 8 (zákaz štrajku) a odsek 9 (zákaz členstva v politických stranách a aktívnej politickej činnosti vrátane kandidatúry do NR SR a Európskeho parlamentu) sú ústavno-inštitucionálnymi zárukami apolitickosti a nekonfliktnosti výkonu súdnictva s inými mocenskými zložkami — sudca, ktorý politicky pôsobí, stráca dôveryhodnosť nestranného arbitra. Odsek 10 upravuje mlčanlivosť s dôkladne vyváženým mechanizmom zbavenia tejto povinnosti (predsedom súdu, resp. predsedom súdnej rady pri najvyšších funkcionároch) a s výslovnou výnimkou pre oznámenie kriminality — táto výnimka reflektuje modernú tendenciu chrániť oznamovateľov protispoločenskej činnosti (whistleblowerov) aj v rámci justície, pričom absolútna hranica zostáva pri hlasovaní v senáte (okrem disciplinárneho konania o závažnom disciplinárnom previnení), čo chráni vnútornú slobodu rozhodovacieho procesu senátu.
+
+**Zdroj povinnosti konať plynulo.** V bode 6 odvolací disciplinárny senát opravil odkaz prvostupňového súdu na všeobecnú povinnosť v odseku 1. Povinnosť konať v pridelených veciach plynulo a bez zbytočných prieťahov vyvodil konkrétne z odseku 4. Pri novom prejednaní mal súd zároveň overiť priebeh oboch konaní a vyhodnotiť vysvetlenie sudcu týkajúce sa jeho pracovného zaťaženia.
+
+*NS SR, disciplinárne rozhodnutie zo dňa 16. 8. 2010, [2 Dso 4/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=23714).*
 
 ### § 31
 
